@@ -1,0 +1,29 @@
+Microservicio CRUD de Entidades Bancarias
+Descripción Breve: Microservicio RESTful construido con Spring Boot para gestionar el CRUD
+completo de entidades bancarias (Banco).
+Implementa el patrón MVC, utiliza H2 en memoria, aplica el patrón de diseño Strategy para la clasificación de bancos
+y garantiza la integridad de datos con manejo centralizado de excepciones y validación de duplicidad (codigoSwift).
+
+
+Arquitectura: Spring Boot, siguiendo el patrón MVC (Model, View, Controller).
+
+Base de Datos: H2 Database (en memoria) para un desarrollo rápido y fácil testing.
+
+Patrón de Diseño: Strategy Pattern implementado para aplicar reglas de negocio específicas según la Clasificación del Banco (Comercial, Inversión, Cooperativo).
+
+Validaciones Robustas: Manejo centralizado de excepciones y validación de duplicidad por codigoSwift.
+
+Autoconsumo: Endpoint que realiza una llamada interna a la funcionalidad de consulta.
+
+
+Tecnologías
+
+Java 17
+
+Spring Boot 3.5.6
+
+Maven (Gestor de dependencias)
+
+H2 Database
+
+IntelliJ IDEA o IDE compatible
